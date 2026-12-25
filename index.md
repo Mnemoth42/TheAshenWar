@@ -1,19 +1,25 @@
 # Privacy Policy
 
-This privacy policy applies to the The Ashen War app for mobile devices and Windows devices, together with any related services operated by Brian K. Trotter (collectively, the "Application"). Brian K. Trotter is hereby referred to as the "Service Provider".
+This privacy policy applies to The Ashen War app for mobile devices, Windows devices, and web browsers, together with any related services operated by Brian K. Trotter (collectively, the "Application"). Brian K. Trotter is hereby referred to as the "Service Provider".
 
 ## Information Collection and Use
 
-The Application collects information when you download and use it. This information may include information such as
+You can play the Application without an account. Your progress is then saved only on your device.
 
-- Your device's Internet Protocol address
-- The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-- The time spent on the Application
-- your operating system you use
+If you choose to sign in, the Application uses Unity Player Accounts and Unity's online services so that your progress can follow you between devices. The following information is then collected:
+
+- **Player ID:** an identifier Unity gives your account for this Application.
+- **Saved progress:** your characters, their names, levels, abilities, and appearance, and the time of each save.
+
+You give your email address to Unity when you create or sign in to your Unity account. The Application does not ask Unity for it and does not store it.
+
+Whether or not you sign in, the Application connects to Unity's services when it starts. Unity may then receive technical information such as your Internet Protocol (IP) address, your operating system, and the type of device you use.
+
+This information is used to sign you in, to store your progress and keep it the same on your devices, and to keep these services working. The Application does not show advertising, and the Service Provider does not use analytics to track how you play.
 
 ## Cookies and tracking technologies
 
-The Application or its third-party SDKs may use cookies, SDKs, pixels, and similar technologies to support functionality, analytics, or service delivery. Where required by applicable law, the Service Provider will obtain consent before using non-essential tracking technologies.
+The Application does not use cookies or similar technologies for advertising or to track you. It stores your saved progress and your sign-in session on your device, or in your browser's storage if you play on the web. Unity's sign-in page may use its own cookies, which are covered by Unity's privacy policy.
 
 ## Your Rights
 
@@ -23,13 +29,11 @@ You may request access to, correction of, or deletion of your personal data held
 
 If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at mnemoth42@gmail.com.
 
-The Service Provider may use the information you provide to send important information, required notices, and, where permitted by law, marketing communications.
-
-For a better experience while using the Application, the Service Provider may require you to provide certain personally identifiable information, including but not limited to Email, User Id. The information the Service Provider requests will be retained and used as described in this privacy policy.
+The Service Provider does not sell your personal information or share it for advertising.
 
 ## Third Party Access
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+The information described under "Information Collection and Use" is processed by Unity, which provides the sign-in (Unity Player Accounts and Unity Authentication) and stores your saved progress (Unity Cloud Save). The Service Provider does not share your information with anyone else, except as described in this privacy policy.
 
 ## International Data Transfers
 
@@ -53,20 +57,26 @@ The Service Provider may disclose User Provided and Automatically Collected Info
 
 ## Opt-Out Rights
 
-You can stop further collection of information from your mobile device or Windows device by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
+You can stop further collection of information from your mobile device or Windows device by uninstalling the Application, or from your web browser by no longer using it and clearing its site data. You can also sign out in the Application at any time, which stops your progress from being sent to the cloud. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.
 
 To request deletion of your personal data, to withdraw consent, or to exercise any of your rights, contact the Service Provider at mnemoth42@gmail.com.
 
 ## Data Retention Policy
 
-The Service Provider retains personal data based on its necessity for the stated purposes:
+- **Progress saved on your device** stays there until you delete it, uninstall the Application, or clear your browser's site data. Some devices may keep saved files after an uninstall.
+- **Player ID and progress saved in the cloud** are kept until you delete your account or ask for them to be deleted, so that you can come back to the game later.
+- **Data required for legal compliance** is kept as long as required by applicable law.
 
-- User Provided Data: Retained for the duration of your use of the Application plus 12 months thereafter, unless longer retention is required by law
-- Automatically Collected Data: Retained for up to 24 months from collection, unless longer retention is required for legal compliance
-- Aggregated and Anonymized Data: Retained indefinitely as it no longer identifies you
-- Data required for legal compliance: Retained as long as required by applicable law
+## Deleting Your Account and Data
 
-You may request deletion of your personal data, subject to any legal obligation to retain it. If you want the Service Provider to delete User Provided Data submitted through the Application, please contact them at mnemoth42@gmail.com. Please note that some User Provided Data may be required for the Application to function properly.
+You can delete your account for The Ashen War, and the progress saved in the cloud, at any time:
+
+- **In the Application:** sign in, choose "Delete account" on the start screen, and confirm. You can choose to keep or delete the progress on that device. Your cloud progress and Player ID are deleted as soon as it finishes.
+- **By email:** if you no longer have the Application, write to mnemoth42@gmail.com and ask for your account to be deleted. Include your Player ID if you have it, which the start screen shows while you are signed in.
+
+Deleted cloud progress cannot be restored. Progress kept on a device stays there until you remove it. If you are signed in on other devices, sign out on them too, so that they do not upload their progress again.
+
+Your Unity login belongs to Unity and is not deleted. To delete it, contact Unity.
 
 ## Children
 
